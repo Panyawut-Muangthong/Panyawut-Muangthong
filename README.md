@@ -1,5 +1,5 @@
 <h1 align="center">HI I'M PANYAWUT MUANGTHONG</h1>
-<h3 align="center">A Undergraduate student from Thailand. I've been studying in Computor Engineering and Digital Technology (CEDT 04) CHULA. )</h3>
+<h3 align="center">A Undergraduate student from Thailand. I've been studying in Computor Engineering and Digital Technology (CEDT 04) CHULA. </h3>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
